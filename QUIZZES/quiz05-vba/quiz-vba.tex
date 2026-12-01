@@ -1,0 +1,101 @@
+\documentclass[10pt]{article}
+\usepackage[margin=.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{graphicx}
+
+\begin{document}
+	
+\textbf{Name:} \underline{\hspace{3 in}}\\
+
+\vspace{0.25 in}
+
+\textbf{Quiz 5}\hfill \emph{MAT 336 - Information Systems} \hfill 1 December 2026\\
+
+\hrule 
+\vspace{1em}
+\noindent You may use one 8.5" x 11" sheet of notes, written or typed by you on one side only. No other materials are allowed.\\
+
+
+\textbf{Select the best answer for the following questions:}
+\begin{enumerate}
+
+\item (1 point) What best descibes the variable \texttt{x}? \begin{verbatim} Dim x() As Integer \end{verbatim} 
+\begin{enumerate} \item Integer \item Variant \item Array of Integers \item The variable has no data type. \end{enumerate} 
+
+\item (1 point) Which statement is most appropriate if you only want to execute some statements if a particular condition is met? Select the best option. \begin{enumerate} \item \texttt{Do While ... Loop} \item \texttt{Do ... Loop While} \item \texttt{Do ... Loop Until} \item \texttt{Do Until ... Loop} \end{enumerate} 
+
+\item (1 point) Which statement will name the range \texttt{A2:A12} ``Foods''? Assume all variables are declared. \begin{enumerate} \item \texttt{Foods = Range("A2:A12")} \item \texttt{Set Foods = Range("A2:A12")} \item \texttt{Range("A2:A12").Name = "Foods"} \item \texttt{Set Range("A2:A12").Name = "Foods"} \end{enumerate}
+
+\item (1 point) Which control is not named with proper naming conventions? \begin{enumerate} \item \texttt{txtName} \item \texttt{chkOption} \item \texttt{lblLabel} \item \texttt{cmdButton} \end{enumerate} 
+
+\item (1 point) The most appropriate item for displaying read-only informational text on a form is: 
+\begin{enumerate} \item combo box \item label \item text box \item command button \end{enumerate}
+
+\item (1 point) By defining a variable using \texttt{Public}, where is the variable visible?
+\begin{enumerate}
+	\item Only within that sub/function
+	\item Only within the entire module
+	\item Only within the entire worksheet
+	\item Within the entire workbook
+\end{enumerate}
+
+\subsection*{Indicate whether the following statements are True or False.}
+
+\item (1 point) True or False: Controls are objects within VBA, having their own set of properties and methods.
+
+\item (1 point) True or False: The macro recorder translates Excel actions into VBA langauge statements.
+
+
+
+
+
+
+
+\subsection*{Free Response Questions}
+\item (3 points) Complete the sub below so that it asks the user for an integer between 1 and 100 and then displays a message box with "fail" if the number is 1-65, "medium" if the number is 65-79, and "high" if the number is 79-100. You may assume the user will only enter integer values 1-100.  
+\begin{verbatim}
+	Sub displayRank()  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	End Sub
+\end{verbatim}
+
+\vspace{1in}
+
+
+\item (4 points) Which cell(s) do lines \textbf{2 through 5} of the code below select? Identify the cell(s) using overall sheet row number and column letter (A, B, C, etc.). If the cells form a range of more than one cell, only indicate the upper left and lower right cells of the range.
+\begin{verbatim}
+1  With Range("A1:E6")
+
+2   	.Rows(2).Select                 		_______________________________________
+
+3   	.Cells(2,2).Select                 	_______________________________________
+
+4   	.Range(.Cells(2,2),.Cells(4,5)).Select    _______________________________________
+
+5  Range("E6").Offset(3, -2).Select            _______________________________________
+\end{verbatim}
+
+
+\end{enumerate}
+
+\end{document}
