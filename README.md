@@ -8,6 +8,7 @@ Course materials for Information Systems (USCGA course)
 **See `ADMIN/Accessing Course Content using GitHub.docx` for guidance on using this repo.**  Ask me if you have any questions.
 
 ## Repository history and updates (except for minor ones)
+* **2026-12-12** - added final exam computing portion files
 * **2026-12-10** - added solutions to homeworks 07, 08, and 09
 * **2026-12-01** - updated final exam info, added quiz05 solutions
 * **2026-11-30** - added final exam info and course wrap-up slides
